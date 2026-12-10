@@ -63,7 +63,7 @@ def services(request):
         qs = qs.filter(business__category=category)
     return Response(ServiceSerializer(qs.select_related("business").order_by("name"), many=True).data)
 
-@api_view(["GET"])
+@api_view([""])
 @permission_classes([AllowAny])
 def slots(request):
     service = request.query_params.get("service", "").strip()
