@@ -1,2 +1,8 @@
+
 import DirectoryPage from "@/components/DirectoryPage";
-export default function Page(){return <DirectoryPage category="places"/>;}
+
+export default function Page() {
+    return (
+        <DirectoryPage category="places" />
+    );
+}
