@@ -2,6 +2,7 @@ from django.contrib import admin
 from .models import Business, City, Event, EventBooking, Notice, Place, Service, ServiceBooking, ServiceSlot
 
 @admin.register(City)
+
 class CityAdmin(admin.ModelAdmin):
     list_display = ("name", "slug")
     prepopulated_fields = {"slug": ("name",)}
